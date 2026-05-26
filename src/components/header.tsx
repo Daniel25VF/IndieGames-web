@@ -99,14 +99,13 @@ export default function Header({
 
       <div className="auth-buttons">
         {!isDesktop && (
-          <a
+          <button
             className="btn-download"
-            href={import.meta.env.VITE_DOWNLOAD_URL}
-            download
             title="Descargar aplicación de escritorio"
+            onClick={() => window.open(import.meta.env.VITE_DOWNLOAD_URL, '_blank')}
           >
             ⬇ Descargar
-          </a>
+          </button>
         )}
 
         {isAuthenticated ? (
