@@ -7,8 +7,8 @@ import {
 } from "amazon-cognito-identity-js"
 
 const userPool = new CognitoUserPool({
-  UserPoolId: "us-east-1_QcUGOhJYI",
-  ClientId: "7vjudsjeu488764orqv7oka5af",
+  UserPoolId: "eu-west-1_l8A45PTbI",
+  ClientId: "358kkjka3qdo3jqt7a3piiqmad",
 })
 
 export interface AuthUser {
